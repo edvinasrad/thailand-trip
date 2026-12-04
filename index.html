@@ -519,8 +519,8 @@ a.ag:hover { background: color-mix(in srgb, var(--pp) 30%, var(--surface)); }
     </a>
     <a class="pick s-bkk" href="#d3">
       <span class="e" aria-hidden="true">👑</span><h3>Temples</h3>
-      <p>The Grand Palace at opening, Wat Pho's giant Reclining Buddha, then Wat Arun across the river. €13 + €8 + €5.</p>
-      <p class="when">Fri 4 Dec · from 08:30</p>
+      <p>Wat Pho's giant Reclining Buddha, then Wat Arun across the river. €8 + €5. The Grand Palace is optional.</p>
+      <p class="when">Fri 4 Dec · from 10:15</p>
     </a>
     <a class="pick s-bkk" href="#d4">
       <span class="e" aria-hidden="true">🥊</span><h3>Muay Thai</h3>
@@ -541,8 +541,7 @@ a.ag:hover { background: color-mix(in srgb, var(--pp) 30%, var(--surface)); }
   <h3 class="else">Anything else? Yes, these are in the plan too</h3>
   <ul class="extras">
     <li><a href="#d2">🍜 Chinatown street food <small>Thu 3</small></a></li>
-    <li><a href="#d3">⛴️ River boat on the Chao Phraya <small>Fri 4</small></a></li>
-    <li><a href="#d3">🛶 Canal boat past the giant Buddha <small>Fri 4</small></a></li>
+    <li><a href="#d3">⛴️ Ferry across the Chao Phraya to Wat Arun <small>Fri 4</small></a></li>
     <li><a href="#d4">🛍️ Chatuchak weekend market <small>Sat 5</small></a></li>
     <li><a href="#d18">🏡 Jim Thompson House <small>Sat 19</small></a></li>
   </ul>
@@ -796,7 +795,7 @@ a.ag:hover { background: color-mix(in srgb, var(--pp) 30%, var(--surface)); }
     { id: "lumphini", n: "Lumphini Park", ll: [13.7306, 100.5415], k: "sight", s: "bkk", z: 11.5, side: "r", note: "Big city park where huge water monitors swim the lake. Free, open 04:30–21:00." },
     { id: "supanniga", n: "Supanniga Eating Room", ll: [13.74426, 100.49178], k: "food", s: "bkk", z: 13.5, side: "l", note: "Rooftop Thai with a Wat Arun view, by Tha Tien pier. In the Michelin Guide. Pin approximate." },
     { id: "somtum", n: "Somtum Der", ll: [13.72767, 100.53642], k: "food", s: "bkk", z: 13, side: "r", note: "Isan food on Sala Daeng Road, by BTS Sala Daeng. In the Michelin Guide for years." },
-    { id: "paknam", n: "Wat Paknam Big Buddha", ll: [13.72167, 100.47043], k: "sight", s: "bkk", z: 12, side: "l", note: "Bangkok's biggest Buddha statue, seen from the canal boat on Fri 4." },
+    { id: "paknam", n: "Wat Paknam Big Buddha", ll: [13.72167, 100.47043], k: "sight", s: "bkk", z: 12, side: "l", note: "Bangkok's biggest Buddha statue, by the Thonburi canals. Not in the plan now." },
     { id: "niyom", n: "Thai Niyom", ll: [13.74190, 100.54912], k: "food", s: "bkk", z: 12.5, side: "r", note: "Michelin Bib Gourmand Thai food in Mahatun Plaza, by BTS Phloen Chit. Open 11:00–21:00 (Time Out says 20:00)." },
     { id: "skywalk", n: "Mahanakhon SkyWalk", ll: [13.72341, 100.52822], k: "sight", s: "bkk", z: 11.5, side: "l", note: "Glass floor on the 78th floor. 10:00–19:00, last entry 18:30. About €27 online." },
     { id: "chinatown", n: "Chinatown", ll: [13.74115, 100.50831], k: "food", s: "bkk", z: 12, side: "r", note: "Yaowarat Road: street food from early evening." },
@@ -870,24 +869,21 @@ a.ag:hover { background: color-mix(in srgb, var(--pp) 30%, var(--surface)); }
       notes: [
         ["tip", "Keep the first evening easy. Your Bangkok list is on Fri 4 and Sat 5."],
       ] },
-    { id: "d3", date: "2026-12-04", s: "bkk", t: "Temples, canals and the glass floor at sunset", ln: ["river-boat"],
+    { id: "d3", date: "2026-12-04", s: "bkk", t: "Two temples, then an easy afternoon",
       items: [
-        ["07:45", "⛴️", "River boat from <b>Sathorn pier</b> up the Chao Phraya to Tha Chang, by the palace. Leave the hotel at about 07:10: BTS from Nana, change at Siam for Saphan Taksin, about 30 min.", "sathorn"],
-        ["08:30", "👑", "<b>Grand Palace</b> and the Emerald Buddha, right at opening, before the heat and the tour groups. €13.", "palace"],
-        ["11:00", "🛕", "<b>Wat Pho</b> and its 46 m Reclining Buddha. €8.", "watpho"],
-        ["12:00", "🍛", "Lunch at <b>Supanniga Eating Room</b>, by Tha Tien pier: home-style Thai on a rooftop facing Wat Arun, in the Michelin Guide. Dishes about ฿200–400. 392/25-26 Maha Rat Road.", "supanniga"],
-        ["13:15", "🌅", "The little cross-river ferry from Tha Tien pier to <b>Wat Arun</b>. €5, cash.", "watarun"],
-        ["14:30", "🛶", "<b>Canal longtail boat</b>, 2 h with a guide: the old Thonburi canals, the Artist's House on Khlong Bang Luang, and past the giant Buddha at <b>Wat Paknam</b>, the biggest in Bangkok. About €31 each. It meets near MRT Sanam Chai, by Wat Pho.", "paknam"],
-        ["16:30", "🚇", "MRT Sanam Chai → Silom, about 15 min, then BTS Sala Daeng → Chong Nonsi, one stop."],
-        ["17:15", "🏙️", "<b>Mahanakhon SkyWalk</b>, 78th floor: walk out on the glass floor as the sun sets, at about 17:50. Last entry 18:30.", "skywalk"],
-        ["19:00", "🥗", "Dinner at <b>Somtum Der</b>, 5/5 Sala Daeng Road, about 12 min on foot: Isan food (papaya salad, grilled chicken, sticky rice), in the Michelin Guide for years. Then BTS Sala Daeng → Nana, changing at Siam.", "somtum"],
+        ["09:30", "🚕", "Grab from the hotel to <b>Wat Pho</b>, about 30–40 min."],
+        ["10:15", "🛕", "<b>Wat Pho</b> and its 46 m Reclining Buddha. €8. Give it 45 min to an hour.", "watpho"],
+        ["11:15", "⛴️", "The little cross-river ferry from Tha Tien pier to <b>Wat Arun</b>, 3 min, cash. About 45 min there; skip the steep climb if you're tired. €5.", "watarun"],
+        ["12:15", "🍛", "Ferry back and lunch by the pier: <b>Supanniga Eating Room</b>, a rooftop facing Wat Arun (392/25-26 Maha Rat Road), or any café along Maha Rat Road.", "supanniga"],
+        ["13:30", "🚕", "Grab back to the hotel: nap and pool, as long as you like."],
+        ["17:15", "🏙️", "If you're up for it: <b>Mahanakhon SkyWalk</b>, 78th floor, for the sunset at about 17:50. BTS Nana → Siam → Chong Nonsi. Last entry 18:30.", "skywalk"],
+        ["19:00", "🥗", "Dinner at <b>Somtum Der</b>, 5/5 Sala Daeng Road, about 12 min on foot: Isan food in the Michelin Guide. Too tired? Just eat near the hotel.", "somtum"],
       ],
       notes: [
-        ["book", "SkyWalk sunset ticket online a day or two ahead, about €27. Shoes come off for the glass tray, and phones aren't allowed on it."],
-        ["book", "Supanniga is popular: book a rooftop table for 12:00. Book the canal boat online too, and check its start time fits 14:30."],
-        ["warn", "If someone outside says the palace is closed today, it's a scam: walk on. It really can close for royal ceremonies, so check the official site the day before."],
-        ["tip", "Temples: shoulders and knees covered, nothing tight or see-through, shoes off inside."],
-        ["alt", "If it rains the SkyWalk deck closes, so move it to Sat 19."],
+        ["tip", "Jet-lag day, kept simple: one Grab there, two temples side by side, one Grab back. No Grand Palace and no boat tour."],
+        ["tip", "Temples: shoulders and knees covered, nothing tight or see-through, shoes off inside. Bring water and baht in cash."],
+        ["alt", "Want the <b>Grand Palace</b> after all? Go there first, at about 10:00, for 2 h (€13, last entry 15:30). Or skip SkyWalk tonight and do it on Sat 19 at 17:00."],
+        ["warn", "If someone outside says a temple is closed today, it's a scam: walk on."],
       ] },
     { id: "d4", date: "2026-12-05", s: "bkk", t: "Lizards, market and Muay Thai",
       items: [
